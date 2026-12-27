@@ -1,0 +1,13 @@
+/framework/
+/public_html/
+*.log
+*.sqlite*
+.env
+.env.*
+!.env.example
+/library/storage/**
+!/library/storage/**/
+!/library/storage/**/.gitignore
+/library/public/uploads/*
+!/library/public/uploads/covers/
+/library/public/uploads/covers/*

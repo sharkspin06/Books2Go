@@ -1,0 +1,45 @@
+.library-nav {
+    @apply relative bg-white py-3;
+    box-shadow: 0 1px 0 var(--line), 0 4px 16px rgb(9 47 34 / 6%);
+}
+.library-brand {
+    @apply inline-flex shrink-0 items-center gap-2 text-[2rem] font-bold no-underline;
+    color: #2e7d32;
+}
+.library-brand .brand-number {
+    color: #ffde5a;
+    text-shadow: -1px -1px 0 #005700, 1px -1px 0 #005700,
+                 -1px 1px 0 #005700, 1px 1px 0 #005700;
+}
+.library-nav :is(.menu-toggle, .category-links a, .library-actions a) {
+    @apply flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold no-underline transition-colors;
+    color: #384e45;
+}
+.library-nav .menu-toggle {
+    border: 1px solid var(--line);
+}
+.category-links {
+    @apply grid gap-1 py-3 sm:grid-cols-2 xl:flex xl:flex-wrap xl:justify-center xl:py-0;
+}
+.library-actions {
+    @apply flex shrink-0 items-center justify-between gap-2 border-t pt-3 xl:ms-auto xl:border-t-0 xl:border-l xl:pt-0 xl:pl-3;
+}
+.library-nav :is(.menu-toggle, .category-links a, .library-actions a):where(:hover) {
+    background: #f1f7f3;
+    color: var(--dark-green);
+}
+.library-nav a[aria-current="page"] {
+    background: #e2f4e9;
+    color: #095d3a;
+}
+.library-nav .library-actions .library-login {
+    @apply justify-center rounded-xl px-4 text-white;
+    background: var(--primary-green);
+    box-shadow: 0 2px 5px rgb(9 75 45 / 15%);
+}
+.library-nav .library-actions .library-login:hover {
+    background: var(--dark-green);
+}
+@media (min-width: 80rem) {
+    .library-nav .category-links a { padding-inline: clamp(.45rem, .68vw, .85rem); }
+}

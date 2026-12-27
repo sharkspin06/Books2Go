@@ -1,0 +1,48 @@
+Books2Go
+SDO San Jose City Library Hub
+
+Project overview
+
+Books2Go is a web application for borrowing and managing books at the
+SDO San Jose City Library Hub. Borrowers can search the catalog, check
+how many copies are available, and request several titles in one visit.
+
+For example, a borrower who needs books for a class can open a title,
+read its synopsis, and choose a quantity within the library's limits.
+After reviewing the cart and accepting the library policies, the borrower
+enters a Library Hub ID, checks the school details, and selects pickup
+and return dates. Library staff review the request before pickup.
+
+Administrators can manage the collection, track loans and returns, and
+see which books are overdue. They can also update school records,
+borrowing limits, and the policies shown at checkout.
+
+Screenshot guide
+
+The numbered PNG files show the borrowing process and the staff tools.
+The screenshots use sample borrower and school records.
+
+Catalog and borrowing
+
+01-Catalog.png             Browse book covers, search, and filter by category.
+02-Book-Details.png        Read the synopsis and check availability and limits.
+03-Select-Quantity.png     Choose how many copies to add to the cart.
+04-Help.png                Find instructions for searching and borrowing.
+05-Book-Cart.png           Review titles, change quantities, or clear the cart.
+06-Library-Policies.png    Read the policies and select both agreements.
+07-Review-Cart.png         Check the selected titles and total number of copies.
+08-Borrower-Details.png    Enter borrower details and schedule pickup and return.
+09-Confirm-Borrowing.png   Review the complete request before submitting it.
+
+Administration
+
+10-Admin-Login.png         Sign in to the staff area.
+11-Dashboard.png           View collection totals, pending requests, and activity.
+12-Notifications.png       Check new requests, upcoming returns, and overdue loans.
+13-Manage-Books.png        Maintain book records and track copy counts.
+14-Manage-Borrowers.png    Review requests, loan status, and returns.
+15-Manage-Schools.png      Manage participating schools and their Library Hub IDs.
+16-Manage-Admins.png       Manage staff accounts and roles.
+17-Borrowing-History.png   Find past transactions by date or status.
+18-System-Adjustments.png  Update policies, categories, limits, and email settings.
+19-Admin-Profile.png       Update account details or change the password.

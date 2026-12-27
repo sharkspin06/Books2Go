@@ -1,0 +1,43 @@
+@reference "tailwindcss";
+
+@layer pages {
+    body {
+        @apply flex min-h-dvh flex-col items-center justify-center gap-6 px-4 py-8;
+        background: #fff;
+    }
+
+    .login-form {
+        @apply w-full max-w-[27rem] bg-white;
+    }
+
+    .login-brand {
+        @apply flex justify-center py-5;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .login-form label {
+        @apply mb-2 block text-sm font-semibold;
+    }
+
+    .login-form .form-control {
+        @apply min-h-12;
+        border-color: #aebfb5;
+    }
+
+    #togglePassword {
+        @apply absolute inset-y-1 right-1 w-14 rounded-lg text-sm font-semibold;
+        color: var(--primary-green);
+    }
+
+    #togglePassword:hover { background: #edf6f0; }
+
+    .back-link {
+        @apply mx-auto mt-5 flex w-fit items-center gap-2 py-1 text-sm font-medium no-underline hover:underline;
+        color: var(--dark-green);
+        text-underline-offset: 3px;
+    }
+
+    .login-footer {
+        @apply flex items-center justify-center gap-2 text-center text-sm font-medium text-slate-600;
+    }
+}

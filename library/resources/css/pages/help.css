@@ -1,0 +1,72 @@
+@reference "tailwindcss";
+@layer pages {
+    :root {
+        --primary-green: #2E7D32;
+        --secondary-green: #4CAF50;
+        --dark-green: #1B5E20;
+        --light-green: #81C784;
+    }
+
+    body {
+        background: linear-gradient(135deg, var(--dark-green), var(--secondary-green));
+        min-height: 100vh;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    .help-container {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        margin: 30px auto;
+        padding: 30px;
+    }
+
+    .help-nav {
+        position: sticky;
+        top: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        padding: 20px;
+    }
+
+    .help-nav .nav-link {
+        color: var(--dark-green);
+        padding: 8px 15px;
+        border-radius: 5px;
+        margin-bottom: 5px;
+        transition: all 0.3s ease;
+    }
+
+    .help-nav .nav-link:hover,
+.help-nav .nav-link.active {
+        background: var(--primary-green);
+        color: white;
+    }
+
+    .help-section {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .help-section:last-child {
+        border-bottom: none;
+    }
+
+    .help-section h2 {
+        color: var(--primary-green);
+        margin-bottom: 20px;
+    }
+
+    .help-section h3 {
+        color: var(--dark-green);
+        margin: 15px 0;
+    }
+
+    .step-box {
+        background: #f8f9fa;
+        border-left: 4px solid var(--primary-green);
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 0 5px 5px 0;
+    }
+}

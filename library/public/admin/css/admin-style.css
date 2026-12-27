@@ -1,0 +1,215 @@
+.admin-sidebar {
+    width: 250px;
+    position: fixed;
+    height: 100%;
+    background: #f8f9fa;
+    padding: 20px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.nav-link.active {
+    background: #e9ecef;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+/* Mobile responsive styles */
+@media (max-width: 768px) {
+    .admin-sidebar {
+        width: 100%;
+        max-width: 300px;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        background: rgba(248, 249, 250, 0.98);
+        backdrop-filter: blur(10px);
+    }
+    .admin-sidebar.show {
+        transform: translateX(0);
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    .admin-main {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+    .mobile-toggle {
+        display: block !important;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        z-index: 1001;
+        background: white;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        cursor: pointer;
+    }
+    .table-responsive {
+        margin: 0 -15px;
+        width: calc(100% + 30px);
+        overflow-x: auto;
+    }
+    .table td .action-buttons {
+        flex-wrap: wrap;
+        gap: 5px;
+        width: auto;
+        min-width: auto;
+    }
+    .action-btn {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+.content-header h1 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.admin-main {
+    margin-left: 250px;
+    padding: 30px;
+    min-height: 100vh;
+    transition: margin-left 0.3s ease;
+}
+
+.table td .action-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 32px;
+    width: 140px;
+    min-width: 140px;
+    max-width: 140px;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table th {
+    text-align: center;
+}
+
+.modal .modal-header {
+    background: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 1.5rem;
+}
+
+.modal .modal-body {
+    padding: 1.5rem;
+}
+
+.modal .table {
+    margin-bottom: 0;
+}
+
+.modal .input-group {
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+}
+
+.action-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dee2e6;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.action-btn:hover {
+    background: #f8f9fa;
+    border-color: #ced4da;
+}
+
+.action-btn.btn-edit {
+    color: #ffc107;
+}
+
+.action-btn.btn-delete {
+    color: #dc3545;
+}
+
+/* Main Site Link Styles */
+.admin-sidebar .nav-link[href="../adjustment.php"] {
+    background-color: white;
+    color: #2E7D32 !important;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand img {
+    max-width: 100%;
+    height: 50px;
+    width: auto;
+    margin-right: 4px;
+    vertical-align: middle;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        height: 40px;
+    }
+}
+
+.admin-sidebar .nav-link[href="../adjustment.php"]:hover {
+    background-color: #2E7D32;
+    color: white !important;
+}
+
+.notification-count {
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    position: relative;
+    margin-left: 8px;
+}
+
+.search-highlight {
+    background-color: rgba(6, 194, 15, 0.3);
+    padding: 2px;
+    border-radius: 2px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.modal-dialog {
+    display: flex;
+    align-items: center;
+    min-height: calc(100% - 1rem);
+    margin: 0.5rem auto;
+}
+
+.modal.fade .modal-dialog {
+    transform: translate(0, -50px);
+    transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+    transform: none;
+}
+
+.modal-content {
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+}
