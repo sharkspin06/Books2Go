@@ -4,7 +4,7 @@ Books2Go is a web application for the **SDO San Jose City Library Hub**. Borrowe
 
 [Setup](#run-locally) · [Screenshots](#screenshots) · [Tests](#tests)
 
-[![Admin dashboard showing collection totals, pending requests, notifications, and recent borrowing activity](Screenshots/11-Dashboard.png)](Screenshots/11-Dashboard.png)
+[![Book covers, search, and category filters](Screenshots/01-Catalog.png)](Screenshots/01-Catalog.png)
 
 ## How borrowing works
 
@@ -55,16 +55,12 @@ Before accepting real requests, replace the sample policies in **System Adjustme
 
 ## Screenshots
 
-The dashboard above and the 18 screenshots below show the application with sample records. Expand a section and select an image to view it at full size.
+The public catalog above and the 18 screenshots below show the application with sample records. Expand a section and select an image to view it at full size.
 
 [Open the screenshot folder](Screenshots/) · [Read the screenshot guide](Screenshots/Books2Go-Description.txt)
 
 <details>
-<summary><strong>Browse the collection</strong> (4 screenshots)</summary>
-
-#### Catalog
-
-[![Book covers, search, and category filters](Screenshots/01-Catalog.png)](Screenshots/01-Catalog.png)
+<summary><strong>Browse the collection</strong> (3 screenshots)</summary>
 
 #### Help
 
@@ -106,11 +102,15 @@ The dashboard above and the 18 screenshots below show the application with sampl
 </details>
 
 <details>
-<summary><strong>Manage the library</strong> (9 screenshots)</summary>
+<summary><strong>Manage the library</strong> (10 screenshots)</summary>
 
 #### Admin login
 
 [![Staff sign-in form](Screenshots/10-Admin-Login.png)](Screenshots/10-Admin-Login.png)
+
+#### Dashboard
+
+[![Admin dashboard showing collection totals, pending requests, notifications, and recent borrowing activity](Screenshots/11-Dashboard.png)](Screenshots/11-Dashboard.png)
 
 #### Notifications
 
